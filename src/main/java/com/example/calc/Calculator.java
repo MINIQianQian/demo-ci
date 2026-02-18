@@ -7,6 +7,7 @@ public class Calculator {
         if (b == 0) {
             throw new IllegalArgumentException("b must not be 0");
         }
+        // test auto jenkins
         return a / b;
     }
 }
